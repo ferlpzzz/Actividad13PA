@@ -4,13 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Actividad13PA.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gestion_academica.py" afterDir="false" />
+    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="Agregue la funcion de mostrar el menu y la funcion de añadir estudiante, con su manejo de excepciones y el diccionario para el nombre, carrera ademas de abrir el de cursos">
+      <change beforePath="$PROJECT_DIR$/gestion_academica.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestion_academica.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +34,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master"
   }
@@ -58,6 +54,30 @@
       <option name="presentableId" value="Default" />
       <updated>1754331461119</updated>
     </task>
+    <task id="LOCAL-00001" summary="Agregue la funcion de mostrar el menu y la funcion de añadir estudiante, con su manejo de excepciones y el diccionario para el nombre, carrera ademas de abrir el de cursos">
+      <option name="closed" value="true" />
+      <created>1754333020560</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754333020560</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Agregue la funcion de mostrar el menu y la funcion de añadir estudiante, con su manejo de excepciones y el diccionario para el nombre, carrera ademas de abrir el de cursos" />
+    <option name="LAST_COMMIT_MESSAGE" value="Agregue la funcion de mostrar el menu y la funcion de añadir estudiante, con su manejo de excepciones y el diccionario para el nombre, carrera ademas de abrir el de cursos" />
   </component>
 </project>

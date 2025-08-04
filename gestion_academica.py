@@ -36,3 +36,30 @@ def add_student():
     except:
         print("Lo sentimos. Ocurrio un error inesperado al agregar al estudiante")
 
+def add_course():
+    try:
+        if len(students) == 0:
+            print("ERROR. No hay estudiantes registrados")
+            return
+        id_student = input("ID del estudiante: ")
+        if id_student not in students:
+            print("ERROR. Id no encontrado")
+            return
+        course = input("Nombre del curso: ")
+        if course == "":
+            print("Error: El nombre del curso no puede estar vacío")
+            return
+        if course in students[id_student]["cursos"]:
+            print("ERROR. El curso ya esta registrado")
+            return
+        note = float(input('Nota (0-100): '))
+        if note < 0 or note > 100:
+            print("ERROR. La nota debe estar entre 0 y 100")
+            return
+        students[id_student]["cursos"][course] = note
+        print(f"El curso {course} con nota {note} ha sido agregado exitosamente")
+    except ValueError:
+        print("ERROR. Ingrese un numero valido para la nota del curso.")
+    except:
+        print("ERROR. Lo sentimos, ocurrio un error inesperado al agregar curso")
+
