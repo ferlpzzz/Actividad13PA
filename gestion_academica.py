@@ -47,7 +47,7 @@ def add_course():
             return
         course = input("Nombre del curso: ")
         if course == "":
-            print("Error: El nombre del curso no puede estar vacío")
+            print("ERROR: El nombre del curso no puede estar vacío")
             return
         if course in students[id_student]["cursos"]:
             print("ERROR. El curso ya esta registrado")
@@ -62,4 +62,31 @@ def add_course():
         print("ERROR. Ingrese un numero valido para la nota del curso.")
     except:
         print("ERROR. Lo sentimos, ocurrio un error inesperado al agregar curso")
+
+def see_student():
+    try:
+        if len(students) == 0:
+            print("ERROR. No hay estudiantes registrados")
+            return
+        id_student = input("ID del estudiante: ")
+        if id_student not in students:
+            print("ERROR: ID no encontrado")
+            return
+        stud = students[id_student]
+        print(f'Nombre: {stud["nombre"]}')
+        print(f'Carrera: {stud["carrera"]}')
+        if len(stud["cursos"]) > 0:
+            print("CURSOS:")
+            for course, note in stud["cursos"].items():
+                print(f"- {course}: {note}")
+        else:
+            print("No tiene ningun curso registrado.")
+    except:
+        print("ERROR. Lo sentimos, ocurrio un error inesperado al consultar estudiante.")
+
+def calculate_average():
+    try:
+        if len(students) == 0:
+            print("ERROR. No hay estudiantes registrados.")
+
 
