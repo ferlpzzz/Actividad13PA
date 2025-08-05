@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="Agregue la funcion verificar aprobacion, pide el ID del estudiante, y basado en los cursos y sus notas muestra los cursos aprobados y los va sumando" />
+    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="Agregue la funcion de mostrar todo, imrpimi la id, el nombre, carrera y los cursos">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gestion_academica.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestion_academica.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,15 +31,16 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.gestion_academica.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -92,7 +96,23 @@
       <option name="project" value="LOCAL" />
       <updated>1754362273809</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="cambie el criterio de aprobacion a 61 segun lo solicitado por la tarea">
+      <option name="closed" value="true" />
+      <created>1754362396032</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1754362396032</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Agregue la funcion de mostrar todo, imrpimi la id, el nombre, carrera y los cursos">
+      <option name="closed" value="true" />
+      <created>1754362752813</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1754362752813</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -112,6 +132,8 @@
     <MESSAGE value="Agregue la funcion de consultar estudiante la cual pide el id del estudiante y con eso muestra su nombre, carrera y el listado de cursos verificando que tenga nota, todo con manejo de excepciones" />
     <MESSAGE value="Agregue la funcion de calcular promedio, solicito el ID de estudiante y sumo los valores de cada curso luego lo divido por el numero de cursos, todo con manejo de excepciones" />
     <MESSAGE value="Agregue la funcion verificar aprobacion, pide el ID del estudiante, y basado en los cursos y sus notas muestra los cursos aprobados y los va sumando" />
-    <option name="LAST_COMMIT_MESSAGE" value="Agregue la funcion verificar aprobacion, pide el ID del estudiante, y basado en los cursos y sus notas muestra los cursos aprobados y los va sumando" />
+    <MESSAGE value="cambie el criterio de aprobacion a 61 segun lo solicitado por la tarea" />
+    <MESSAGE value="Agregue la funcion de mostrar todo, imrpimi la id, el nombre, carrera y los cursos" />
+    <option name="LAST_COMMIT_MESSAGE" value="Agregue la funcion de mostrar todo, imrpimi la id, el nombre, carrera y los cursos" />
   </component>
 </project>

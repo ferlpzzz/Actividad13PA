@@ -1,7 +1,7 @@
 students = {}
 def show_menu():
     print("-----BIENVENIDO AL SISTEMA DE GESTION ACADEMICA-----")
-    print("1-Agregar estudiante")
+    print("1. Agregar estudiante")
     print("2. Agregar curso con nota")
     print("3. Consultar estudiante")
     print("4. Calcular promedio de estudiante")
@@ -33,6 +33,7 @@ def add_student():
                 'cursos' : {}
             }
             print(f"El estudiante {name} ha sido registrado exitosamente.")
+            return True
     except:
         print("Lo sentimos. Ocurrio un error inesperado al agregar al estudiante")
 
@@ -149,5 +150,25 @@ def show_everyone():
                 print("No tiene cursos registrados")
     except:
         print("Ocurrió un error inesperado al mostrar estudiantes")
-
+while True:
+        show_menu()
+        option = input("Seleccione una opcion: (1-7): ")
+        match option:
+            case "1":
+                add_student()
+            case "2":
+                add_course()
+            case "3":
+                see_student()
+            case "4":
+                calculate_average()
+            case "5":
+                aprobation_verify()
+            case "6":
+                show_everyone()
+            case '7':
+                print("Gracias por usar nuestro sistema, hasta pronto :)")
+                break
+            case _:
+                print("ERROR. Opcion no valida")
 
