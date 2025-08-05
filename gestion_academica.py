@@ -104,4 +104,34 @@ def calculate_average():
     except:
         print("ERROR. Lo sentimos, ocurrio un error inesperado al calcular promedio.")
 
+def aprobation_verify():
+    try:
+        if len(students) == 0:
+            print("ERROR. No hay estudiantes registrados")
+            return
+        id_student = input("ID del estudiante: ")
+        if id_student not in students:
+            print("ERROR. ID no encontrado")
+            return
+        course = students[id_student]["cursos"]
+        if len(course) == 0:
+            print("ERROR. El estudiante no tiene cursos registrados aun")
+            return
+        aprove = 0
+        for note in course.values():
+            if note >= 65:
+                aprove += 1
+            total = len(course)
+            print(f"Cursos aprobados: {aprove} / {total}")
+            if aprove == total:
+                print("Felicidades, has aprobado todos los cursos")
+            elif aprove == 0:
+                print("Mal ahi, no aprobo ningun curso")
+            else:
+                print("Ha aprobado algunos cursos")
+    except:
+        print("ERROR. Lo sentimos ocurrio un error inesperado al verificar la aprobacion")
+
+
+
 

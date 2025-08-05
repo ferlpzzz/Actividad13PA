@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="Agregue la funcion de consultar estudiante la cual pide el id del estudiante y con eso muestra su nombre, carrera y el listado de cursos verificando que tenga nota, todo con manejo de excepciones">
+    <list default="true" id="77e28a96-e204-4f6b-9fe8-5ccd8eab1e38" name="Changes" comment="Agregue la funcion de calcular promedio, solicito el ID de estudiante y sumo los valores de cada curso luego lo divido por el numero de cursos, todo con manejo de excepciones">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/gestion_academica.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestion_academica.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -78,7 +79,15 @@
       <option name="project" value="LOCAL" />
       <updated>1754356669748</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Agregue la funcion de calcular promedio, solicito el ID de estudiante y sumo los valores de cada curso luego lo divido por el numero de cursos, todo con manejo de excepciones">
+      <option name="closed" value="true" />
+      <created>1754357335620</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1754357335620</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -96,6 +105,7 @@
     <MESSAGE value="Agregue la funcion de mostrar el menu y la funcion de añadir estudiante, con su manejo de excepciones y el diccionario para el nombre, carrera ademas de abrir el de cursos" />
     <MESSAGE value="Agregue la funcion de añadir curso con manejo de excepciones, en base al id del estudiante añadimos el curso y su nota que debe estar entre 0 y 100" />
     <MESSAGE value="Agregue la funcion de consultar estudiante la cual pide el id del estudiante y con eso muestra su nombre, carrera y el listado de cursos verificando que tenga nota, todo con manejo de excepciones" />
-    <option name="LAST_COMMIT_MESSAGE" value="Agregue la funcion de consultar estudiante la cual pide el id del estudiante y con eso muestra su nombre, carrera y el listado de cursos verificando que tenga nota, todo con manejo de excepciones" />
+    <MESSAGE value="Agregue la funcion de calcular promedio, solicito el ID de estudiante y sumo los valores de cada curso luego lo divido por el numero de cursos, todo con manejo de excepciones" />
+    <option name="LAST_COMMIT_MESSAGE" value="Agregue la funcion de calcular promedio, solicito el ID de estudiante y sumo los valores de cada curso luego lo divido por el numero de cursos, todo con manejo de excepciones" />
   </component>
 </project>
