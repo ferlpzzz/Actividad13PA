@@ -119,7 +119,7 @@ def aprobation_verify():
             return
         aprove = 0
         for note in course.values():
-            if note >= 65:
+            if note >= 61:
                 aprove += 1
             total = len(course)
             print(f"Cursos aprobados: {aprove} / {total}")
@@ -132,6 +132,6 @@ def aprobation_verify():
     except:
         print("ERROR. Lo sentimos ocurrio un error inesperado al verificar la aprobacion")
 
-
+def show
 
 
