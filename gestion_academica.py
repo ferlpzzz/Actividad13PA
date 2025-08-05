@@ -88,5 +88,20 @@ def calculate_average():
     try:
         if len(students) == 0:
             print("ERROR. No hay estudiantes registrados.")
+            return
+        id_student = input("ID del estudiante: ")
+        if id_student not in students:
+            print("ERROR. ID no encontrado.")
+            return
+        course = students[id_student]["cursos"]
+        if len(course) == 0:
+            print("ERROR. El estudiante no tiene cursos registrados")
+            return
+        average = sum(course.values()) / len(course)
+        print(f"Promedio del estudiante: {average:.2f}")
+    except ZeroDivisionError:
+        print("ERROR. No se puede dividiro por cero.")
+    except:
+        print("ERROR. Lo sentimos, ocurrio un error inesperado al calcular promedio.")
 
 
