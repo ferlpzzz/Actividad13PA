@@ -132,6 +132,22 @@ def aprobation_verify():
     except:
         print("ERROR. Lo sentimos ocurrio un error inesperado al verificar la aprobacion")
 
-def show
+def show_everyone():
+    try:
+        if len(students) == 0:
+            print("Error: No hay estudiantes registrados")
+            return
+        for id_student, data in students.items():
+            print(f"ID: {id_student}")
+            print(f"Nombre: {data['nombre']}")
+            print(f"Carrera: {data['carrera']}")
+            if len(data["cursos"]) > 0:
+                print("Cursos:")
+                for curso, note in data["cursos"].items():
+                    print(f"- {curso}: {note}")
+            else:
+                print("No tiene cursos registrados")
+    except:
+        print("Ocurrió un error inesperado al mostrar estudiantes")
 
 
